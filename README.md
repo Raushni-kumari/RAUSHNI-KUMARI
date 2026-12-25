@@ -57,7 +57,7 @@ I enjoy working with data, discovering meaningful insights, and creating interac
 - Data retrieval and exploration
 - Business-related data questions
 
-🔗 [View Project](https://github.com/Raushni-kumari/Online_Book_Store)
+🔗[view project]( https://github.com/Raushni-kumari/SQL_Online_Book_Store_Project.git)
 
  3. 📈 Super Store Sales Dashboard
 *Tool:* Power BI
