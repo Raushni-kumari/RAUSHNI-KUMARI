@@ -102,3 +102,11 @@ I enjoy working with data, discovering meaningful insights, and creating interac
 ✨ Learning Every Day | Building Every Day | Growing Every Day ✨
 
  Thanks for visiting my profile! 😊
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Raushni-kumari&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Raushni-kumari&layout=compact&theme=tokyonight)
