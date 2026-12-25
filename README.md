@@ -99,12 +99,6 @@ I enjoy working with data, discovering meaningful insights, and creating interac
 - Attention to Detail
 - Growth Mindset
 
-✨ Learning Every Day | Building Every Day | Growing Every Day ✨
-
- Thanks for visiting my profile! 😊
-
----
-
 ## 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Raushni-kumari&show_icons=true&theme=tokyonight)
@@ -122,3 +116,7 @@ I enjoy working with data, discovering meaningful insights, and creating interac
 
 ### 📈 Power BI – Super Store Sales Analysis
 [View Project](https://github.com/Raushni-kumari/POWER_BI_Super_Store_Sales_Analysis)
+
+✨ Learning Every Day | Building Every Day | Growing Every Day ✨
+
+ Thanks for visiting my profile! 😊
