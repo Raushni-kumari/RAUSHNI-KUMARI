@@ -110,3 +110,15 @@ I enjoy working with data, discovering meaningful insights, and creating interac
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Raushni-kumari&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Raushni-kumari&layout=compact&theme=tokyonight)
+
+---
+## 🚀 Featured Projects
+
+### 📊 Excel – Vrinda Store Data Analysis
+[View Project](https://github.com/Raushni-kumari/Excel_Vrinda_Store_Data_Analysis)
+
+### 🗄️ SQL – Online Book Store
+[View Project](https://github.com/Raushni-kumari/SQL_Online_Book_Store_Project)
+
+### 📈 Power BI – Super Store Sales Analysis
+[View Project](https://github.com/Raushni-kumari/POWER_BI_Super_Store_Sales_Analysis)
