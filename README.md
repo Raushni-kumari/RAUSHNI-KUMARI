@@ -1,20 +1,35 @@
 Hi 👋, I'm Raushni Kumari.
-📍Bihar , Sitamarhi.
-
-Aspiring Data Analyst | Business Analyst.
+📍Pune, Maharashtra, India
 
 👩‍💻 About Me
 
 Hello! I'm *Raushni Kumari*, a BCA student passionate about Data Analytics and Business Intelligence.
 I enjoy working with data, discovering meaningful insights, and creating interactive dashboards that help in better decision-making.
 
-- 🎓 BCA  Student
+- 🎓 BCA  Final year Student
+-  📊 Aspiring Data Analyst | Business Analyst.
 - 📊 Interested in Data Analytics & Business Analytics
-- 🌱 Currently learning Python and improving my analytical skills
+- 🌱 Currently learning Python to strengthen my analytical skills
 - 💡 Passionate about problem-solving and data visualization
-- 🎯 Working towards becoming a skilled Data Analyst
+- 🎯 Focused on building practical-real-world data projects
 
- 🛠️ Technical Skills
+ 🛠️ My Tech Stack
+
+### Currently Working With
+
+- Microsoft Excel 
+- SQL 
+- Power BI
+- Python (Currently Learning)
+
+### Additional Skills
+
+- DAX & KPI Reporting
+- Pivot Tables & Charts
+- Data Cleaning & Preparation
+- Data Visualization
+- Interactive Dashboards
+- Slicers 
 
 📌 Data Analytics Tools
 
@@ -34,6 +49,15 @@ I enjoy working with data, discovering meaningful insights, and creating interac
 - Charts & Slicers
 - Business Insights
 - Pivot Tables & Excel Functions
+
+## 📚 What I'm Learning Right Now
+
+- 🐍 Python for Data Analysis
+- 📊 Advanced SQL Queries
+- 🔗 SQL Joins & Subqueries
+- 📈 Power BI DAX & Dashboard Development
+- 🧠 Business Problem Solving
+- 💡 Real-World Data Analysis Projects
 
  🚀 My Featured Projects
 
